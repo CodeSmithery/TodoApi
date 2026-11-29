@@ -1,9 +1,12 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using TodoApi;
-class TodoDb : DbContext
+namespace TodoApi
 {
-    public TodoDb(DbContextOptions<TodoDb> options)
-        : base(options) { }
+    class TodoDb : DbContext
+    {
+        public TodoDb(DbContextOptions<TodoDb> options)
+            : base(options) { }
 
-    public DbSet<Todo> Todos => Set<Todo>();
+        public DbSet<Todo> Todos => Set<Todo>();
+    }
 }
